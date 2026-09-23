@@ -1,0 +1,10 @@
+{
+  "Pregnancies": 0.0463,
+  "Glucose": 0.174,
+  "BloodPressure": 0.0481,
+  "SkinThickness": 0.1386,
+  "Insulin": 0.3584,
+  "BMI": 0.0902,
+  "DiabetesPedigreeFunction": 0.0716,
+  "Age": 0.0729
+}
