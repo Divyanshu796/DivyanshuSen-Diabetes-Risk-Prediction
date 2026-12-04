@@ -1464,7 +1464,7 @@ def sidebar():
         page = st.radio(
             "Navigation",
             ["🏠 Home",
-             "⚡ Quick Risk Check",
+             "⚡ Habit based Risk Check",
              "🧪 Lab-Based Analysis",
              "📈 Analytics Dashboard",
              "🌿 Health & Lifestyle",
