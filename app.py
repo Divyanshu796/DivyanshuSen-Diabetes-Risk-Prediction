@@ -1,5 +1,5 @@
 """
-Diabetes Prediction Software
+Diabetes Prediction Tool
 Author: Er Divyanshu Sen
 Description: A professional diabetes risk prediction and data analytics application.
 """
