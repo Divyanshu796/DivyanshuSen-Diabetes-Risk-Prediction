@@ -1476,7 +1476,7 @@ def sidebar():
         st.markdown('<hr style="border-color:#334155;margin:1rem 0">', unsafe_allow_html=True)
         st.markdown("""
         <div style="font-size:0.75rem;color:#475569;text-align:center;line-height:1.6">
-        ⚠️ Educational tool only.<br>Not a medical diagnostic system.
+    
         </div>
         """, unsafe_allow_html=True)
 
