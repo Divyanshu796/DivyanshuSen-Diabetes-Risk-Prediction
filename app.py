@@ -18,7 +18,7 @@ from plotly.subplots import make_subplots
 # PAGE CONFIG
 # ─────────────────────────────────────────────
 st.set_page_config(
-    page_title="Diabetes Prediction Software | Er Divyanshu Sen",
+    page_title="Diabetes Prediction Tool | Er Divyanshu Sen",
     page_icon="🩺",
     layout="wide",
     initial_sidebar_state="expanded",
