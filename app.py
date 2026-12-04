@@ -117,6 +117,7 @@ html, body, [class*="css"] {
 .hero-container {
     background: linear-gradient(135deg, #080808 0%, #171717 45%, #8A6D3B 75%, #D4AF37 100%);
     border: 2px solid #D4AF37;
+    box-shadow: 0 0 15px rgba(212, 175, 55, 0.25);
     border-radius: 20px;
     padding: 3rem 2rem;
     text-align: center;
