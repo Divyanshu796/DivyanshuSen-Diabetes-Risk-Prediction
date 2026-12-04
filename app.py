@@ -115,7 +115,7 @@ html, body, [class*="css"] {
 
 /* ── Hero section ── */
 .hero-container {
-    background: linear-gradient(135deg, #111827 0%, #312E81 45%, #0F766E 100%);
+    background: linear-gradient(135deg, #080808 0%, #171717 45%, #8A6D3B 75%, #D4AF37 100%);
     border: 1px solid #1d4ed8;
     border-radius: 20px;
     padding: 3rem 2rem;
