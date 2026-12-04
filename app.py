@@ -1492,7 +1492,7 @@ def main():
     page = sidebar()
 
     if   page == "🏠 Home":               page_home()
-    elif page == "⚡Habit based Risk Check":   page_quick_risk()
+    elif page == "⚡Quick Risk":   page_quick_risk()
     elif page == "🧪 Lab-Based Analysis":  page_lab_analysis()
     elif page == "📈 Analytics Dashboard": page_analytics()
     elif page == "🌿 Health & Lifestyle":  page_health_lifestyle()
