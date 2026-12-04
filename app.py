@@ -670,7 +670,7 @@ def page_home():
     # Hero
     st.markdown("""
     <div class="hero-container">
-        <div class="hero-title">Diabetes Prediction Software</div>
+        <div class="hero-title">Diabetes Prediction Tool</div>
         <div class="hero-subtitle">AI-Powered Risk Assessment &amp; Data Analytics Platform</div>
         <div class="hero-author">By Er Divyanshu Sen</div>
         <div class="hero-badge">🎓 Academic Data Analytics &amp; AI/ML Project</div>
